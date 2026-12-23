@@ -1,4 +1,4 @@
-# daily-update: 2026-12-23 15:12
+# daily-update: 2026-12-24 03:24
 name: Setup environment
 description: Composite action that prepares a build environment
 inputs:
